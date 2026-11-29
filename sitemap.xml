@@ -25,5 +25,9 @@
     <xhtml:link rel="alternate" hreflang="ar" href="https://tarek.one-academy.net/blog/ifrs18-replaces-ias1/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://tarek.one-academy.net/blog/ifrs18-replaces-ias1/#en"/>
   </url>
-  <url><loc>https://tarek.one-academy.net/blog/</loc><lastmod>2026-11-26</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://tarek.one-academy.net/blog/ias21-foreign-currency-explained/</loc><lastmod>2026-11-29</lastmod><changefreq>monthly</changefreq><priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://tarek.one-academy.net/blog/ias21-foreign-currency-explained/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tarek.one-academy.net/blog/ias21-foreign-currency-explained/#en"/>
+  </url>
+  <url><loc>https://tarek.one-academy.net/blog/</loc><lastmod>2026-11-29</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
 </urlset>
