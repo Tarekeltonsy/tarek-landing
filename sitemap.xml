@@ -33,5 +33,9 @@
     <xhtml:link rel="alternate" hreflang="ar" href="https://tarek.one-academy.net/blog/ifrs19-reduced-disclosures/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://tarek.one-academy.net/blog/ifrs19-reduced-disclosures/#en"/>
   </url>
-  <url><loc>https://tarek.one-academy.net/blog/</loc><lastmod>2026-12-03</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://tarek.one-academy.net/blog/ias21-exam-question-june-2018-delta/</loc><lastmod>2026-12-06</lastmod><changefreq>monthly</changefreq><priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://tarek.one-academy.net/blog/ias21-exam-question-june-2018-delta/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tarek.one-academy.net/blog/ias21-exam-question-june-2018-delta/#en"/>
+  </url>
+  <url><loc>https://tarek.one-academy.net/blog/</loc><lastmod>2026-12-06</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
 </urlset>
