@@ -41,5 +41,9 @@
     <xhtml:link rel="alternate" hreflang="ar" href="https://tarek.one-academy.net/blog/dipifr-december-2026-exam-tips/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://tarek.one-academy.net/blog/dipifr-december-2026-exam-tips/#en"/>
   </url>
-  <url><loc>https://tarek.one-academy.net/blog/</loc><lastmod>2026-12-07</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://tarek.one-academy.net/blog/dipifr-vs-cma/</loc><lastmod>2026-12-10</lastmod><changefreq>monthly</changefreq><priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://tarek.one-academy.net/blog/dipifr-vs-cma/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tarek.one-academy.net/blog/dipifr-vs-cma/#en"/>
+  </url>
+  <url><loc>https://tarek.one-academy.net/blog/</loc><lastmod>2026-12-10</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
 </urlset>
