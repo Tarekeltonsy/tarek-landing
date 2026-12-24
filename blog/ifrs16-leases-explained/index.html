@@ -1,0 +1,321 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>شرح IFRS 16 عقود الإيجار: أصل حق الاستخدام والتزام الإيجار بمثال محلول | IFRS 16 Leases Explained — د. طارق التونسي</title>
+<meta name="description" content="شرح IFRS 16 بالعربي: تعريف عقد الإيجار، استثناء قصير الأجل ومنخفض القيمة، قياس التزام الإيجار وأصل حق الاستخدام، مثال محلول بالأرقام، والأخطاء اللي بتضيّع درجات في امتحان DipIFR — بقلم د. طارق التونسي، FCCA.">
+<link rel="canonical" href="https://tarek.one-academy.net/blog/ifrs16-leases-explained/">
+<meta name="robots" content="index,follow">
+<meta property="og:type" content="article">
+<meta property="og:title" content="شرح IFRS 16 عقود الإيجار: أصل حق الاستخدام والتزام الإيجار بمثال محلول">
+<meta property="og:description" content="شرح IFRS 16 بالعربي: تعريف عقد الإيجار، استثناء قصير الأجل ومنخفض القيمة، قياس التزام الإيجار وأصل حق الاستخدام، مثال محلول بالأرقام، والأخطاء اللي بتضيّع درجات في امتحان DipIFR — بقلم د. طارق التونسي، FCCA.">
+<meta property="og:url" content="https://tarek.one-academy.net/blog/ifrs16-leases-explained/">
+<meta property="og:image" content="https://tarek.one-academy.net/ads/dipifr_square.jpg">
+<meta property="og:locale" content="ar_EG">
+<meta property="article:published_time" content="2026-12-24">
+<meta property="article:author" content="https://www.linkedin.com/in/tarek-eltonsy-ca-fcca-esaa-07493988/">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="alternate" hreflang="ar" href="https://tarek.one-academy.net/blog/ifrs16-leases-explained/">
+<link rel="alternate" hreflang="en" href="https://tarek.one-academy.net/blog/ifrs16-leases-explained/#en">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Almarai:wght@400;700;800&family=Montserrat:wght@500;700;900&display=swap">
+<script type="application/ld+json">
+{"@context": "https://schema.org", "@type": "Article", "headline": "شرح IFRS 16 عقود الإيجار: أصل حق الاستخدام والتزام الإيجار بمثال محلول", "alternativeHeadline": "IFRS 16 Leases Explained: Right-of-Use Asset and Lease Liability with a Worked Example", "inLanguage": ["ar", "en"], "datePublished": "2026-12-24", "dateModified": "2026-12-24", "mainEntityOfPage": "https://tarek.one-academy.net/blog/ifrs16-leases-explained/", "image": "https://tarek.one-academy.net/ads/dipifr_square.jpg", "author": {"@type": "Person", "@id": "https://tarek.one-academy.net/#tarek", "name": "Tarek Eltonsy", "alternateName": "طارق التونسي", "url": "https://tarek.one-academy.net/", "sameAs": ["https://www.linkedin.com/in/tarek-eltonsy-ca-fcca-esaa-07493988/", "https://www.youtube.com/@Dr.TarekEltonsy", "https://www.instagram.com/tarekeltonsy.acca.esaa", "https://www.tiktok.com/@tarekeltonsy85", "https://www.facebook.com/738864655971110"]}, "publisher": {"@type": "EducationalOrganization", "name": "ONE Academy", "url": "https://www.one-academy.net", "logo": {"@type": "ImageObject", "url": "https://tarek.one-academy.net/ads/logo_small.png"}}, "about": ["IFRS 16", "Leases", "ACCA DipIFR"], "keywords": "IFRS 16 بالعربي, عقود الإيجار, أصل حق الاستخدام, التزام الإيجار, معدل الاقتراض الإضافي, شرح IFRS 16, DipIFR, IFRS 16 leases explained, right-of-use asset, lease liability"}
+</script>
+<script type="application/ld+json">
+{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "د. طارق التونسي — DipIFR", "item": "https://tarek.one-academy.net/"}, {"@type": "ListItem", "position": 2, "name": "مقالات", "item": "https://tarek.one-academy.net/blog/"}, {"@type": "ListItem", "position": 3, "name": "IFRS 16: عقود الإيجار", "item": "https://tarek.one-academy.net/blog/ifrs16-leases-explained/"}]}
+</script>
+<script type="application/ld+json">
+{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "هل المستأجر بيصنّف الإيجار تشغيلي أو تمويلي في IFRS 16؟", "acceptedAnswer": {"@type": "Answer", "text": "لأ. المستأجر بيطبّق نموذج واحد: أصل حق استخدام والتزام إيجار. التصنيف لتمويلي وتشغيلي عند المؤجر بس."}}, {"@type": "Question", "name": "أستخدم أنهي معدل خصم؟", "acceptedAnswer": {"@type": "Answer", "text": "المعدل الضمني في العقد لو ممكن تحديده بسهولة. لو لأ، معدل الاقتراض الإضافي للمستأجر. وفي الامتحان المعدل في الغالب بيكون معطى في السؤال."}}, {"@type": "Question", "name": "هل لازم أطبّق استثناء الإيجار قصير الأجل؟", "acceptedAnswer": {"@type": "Answer", "text": "لأ، ده اختيار. لو المستأجر اختاره بيطبّقه على فئة الأصول كلها، وبيسجّل الدفعات مصروف على مدة الإيجار."}}]}
+</script>
+<style>
+:root{--navy:#09142a;--navy-2:#0f1c3a;--panel:#111f40;--line:rgba(227,197,122,.28);--gold:#e3c57a;--ivory:#f6f1e6;--muted:#b9c0d3;--wa:#25d366;--ar:'Almarai','Segoe UI',Tahoma,sans-serif;--lat:'Montserrat','Segoe UI',Arial,sans-serif;color-scheme:dark}
+*{box-sizing:border-box}
+body{margin:0;background:var(--navy);color:var(--ivory);font-family:var(--ar);font-size:17.5px;line-height:1.75}
+html[lang=en] body{font-family:var(--lat);font-size:16.5px}
+.wrap{max-width:820px;margin:0 auto;padding:0 18px}
+header{padding:18px 0;display:flex;align-items:center;justify-content:space-between;gap:16px}
+header img{height:48px;width:auto}
+.lang{display:flex;gap:6px;background:var(--navy-2);border:1px solid var(--line);border-radius:30px;padding:4px}
+.lang button{background:transparent;border:0;color:var(--muted);font:700 13px var(--lat);padding:6px 12px;border-radius:24px;cursor:pointer}
+.lang button[aria-pressed=true]{background:var(--gold);color:var(--navy)}
+.crumb{font-size:14px;color:var(--muted);margin:6px 0 18px}.crumb a{color:var(--gold);text-decoration:none}
+h1{font-size:clamp(26px,4vw,38px);line-height:1.3;margin:0 0 10px;font-weight:800}
+.by{display:flex;align-items:center;gap:14px;margin:0 0 28px;color:var(--muted);font-size:15px}
+.by img{width:56px;height:56px;border-radius:50%;object-fit:cover;object-position:top;border:2px solid var(--gold)}
+.by b{color:var(--ivory);display:block;font-size:16px}
+h2{font-size:clamp(21px,3vw,27px);font-weight:800;margin:36px 0 12px}
+h2::after{content:"";display:block;width:56px;height:3px;background:var(--gold);margin-top:8px;border-radius:3px}
+p{margin:0 0 16px}
+ol,ul{padding-inline-start:22px;margin:0 0 16px}li{margin-bottom:12px}
+li b,p b{color:var(--gold)}
+.box{background:var(--panel);border:1px solid var(--line);border-inline-start:4px solid var(--gold);border-radius:12px;padding:16px 18px;margin:0 0 18px}
+.cta{display:inline-flex;align-items:center;gap:10px;background:var(--wa);color:#06220f;text-decoration:none;font-weight:800;font-size:17px;padding:13px 22px;border-radius:40px;margin:6px 0 24px}
+a{color:var(--gold)}
+footer{color:var(--muted);font-size:14px;text-align:center;padding:30px 0 40px;font-family:var(--lat);border-top:1px solid var(--line);margin-top:30px}
+[hidden]{display:none!important}
+.exhibit{background:var(--navy-2);border:1px solid var(--line);border-radius:14px;padding:18px 18px 20px;margin:24px 0}
+.exhibit .cap{font:800 12px var(--lat);color:var(--gold);letter-spacing:.08em;margin:0 0 4px}
+.exhibit .ttl{font-weight:800;font-size:18px;margin:0 0 15px}
+.exhibit .note{font-size:13.5px;color:var(--muted);margin:14px 0 0;line-height:1.6}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:10px}
+.stat{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:16px 8px;text-align:center}
+.stat .n{font:900 26px var(--lat);color:var(--gold);line-height:1}
+.stat .l{font-size:12.5px;color:var(--muted);margin-top:7px;line-height:1.35}
+.road{display:grid;grid-template-columns:repeat(4,1fr);gap:10px}
+.wk{background:var(--panel);border:1px solid var(--line);border-top:3px solid var(--gold);border-radius:12px;padding:14px 13px}
+.wk .b{display:inline-block;background:var(--gold);color:var(--navy);font:900 11px var(--lat);padding:3px 11px;border-radius:20px;margin-bottom:9px}
+.wk h4{margin:0 0 6px;font-size:15px;font-weight:800}
+.wk p{margin:0;font-size:13px;color:var(--muted);line-height:1.55}
+.cmp{width:100%;border-collapse:collapse;font-size:14.5px}
+.cmp th,.cmp td{padding:11px 12px;border-bottom:1px solid rgba(255,255,255,.09);text-align:start;vertical-align:top}
+.cmp th{color:var(--gold);font-weight:800;font-size:13px}
+.cmp tbody tr td:first-child{font-weight:800;color:var(--ivory)}
+.cmp tbody tr:first-child{background:rgba(227,197,122,.06)}
+@media(max-width:620px){.stats{grid-template-columns:repeat(2,1fr)}.road{grid-template-columns:1fr 1fr}.cmp{font-size:12.5px}.cmp th,.cmp td{padding:8px 7px}}
+</style>
+<style>
+.road.five{grid-template-columns:repeat(5,1fr)}
+.cmp td.num,.cmp th.num{text-align:end;font-family:var(--lat);white-space:nowrap}
+.cmp tbody tr:first-child{background:transparent}
+.cmp tbody tr.total{background:rgba(227,197,122,.06)}
+.cmp tbody tr.total td{font-weight:800;color:var(--gold)}
+.jr{font-family:var(--lat);font-size:14.5px;line-height:1.9;direction:ltr;text-align:left}
+@media(max-width:620px){.road.five{grid-template-columns:1fr 1fr}.cmp.sm{font-size:11.5px}.cmp.sm th,.cmp.sm td{padding:7px 4px}.jr{font-size:12.5px}}
+</style>
+<script>
+window.TRK={meta:"2096986014415457",openai:"EsMUDS8M1rASqqkWfB3HbR"};
+(function(){
+  if(TRK.meta){!function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,document,'script','https://connect.facebook.net/en_US/fbevents.js');fbq('init',TRK.meta);fbq('track','PageView');}
+  if(TRK.openai){!function(w,d,s,u){if(w.oaiq)return;var q=function(){q.q.push(arguments)};q.q=[];w.oaiq=q;var j=d.createElement(s);j.async=1;j.src=u;var f=d.getElementsByTagName(s)[0];f.parentNode.insertBefore(j,f)}(window,document,"script","https://bzrcdn.openai.com/sdk/oaiq.min.js");oaiq("init",{pixelId:TRK.openai});}
+  document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[href*="wa.me"]');if(!a)return;var src=(location.search.match(/utm_source=([^&]+)/)||[])[1]||'direct';try{if(window.fbq)fbq('track','Lead',{content_name:'whatsapp_click',source:src});}catch(x){}try{if(window.oaiq)oaiq('measure','lead_created',{type:'customer_action'},{event_id:'wa_'+Date.now()+'_'+Math.random().toString(36).slice(2,8)});}catch(x){}try{if(window.gtag)gtag('event','whatsapp_click',{source:src});}catch(x){}},true);
+})();
+
+/* Metricool web tracking */
+(function(){function loadScript(a){var b=document.getElementsByTagName("head")[0],c=document.createElement("script");c.type="text/javascript",c.src="https://tracker.metricool.com/resources/be.js",c.onreadystatechange=a,c.onload=a,b.appendChild(c)}loadScript(function(){try{beTracker.t({hash:"37c1e0338dd74dedaec018aa0d12059c"})}catch(e){}});})();
+</script>
+</head>
+<body>
+<div class="wrap">
+<header>
+  <a href="https://tarek.one-academy.net/"><img src="../../ads/logo_small.png" alt="ONE Academy"></a>
+  <div class="lang" role="group" aria-label="Language">
+    <button id="btn-ar" aria-pressed="true" onclick="setLang('ar')">عربي</button>
+    <button id="btn-en" aria-pressed="false" onclick="setLang('en')">EN</button>
+  </div>
+</header>
+
+<!-- ================= ARABIC ================= -->
+<article id="ar" lang="ar" dir="rtl">
+<p class="crumb"><a href="https://tarek.one-academy.net/">د. طارق التونسي — دبلومة DipIFR</a> › <a href="/blog/">مقالات</a></p>
+<h1>شرح IFRS 16 عقود الإيجار: أصل حق الاستخدام والتزام الإيجار بمثال محلول</h1>
+<div class="by"><img src="../../ads/tarek_photo.jpg" alt="د. طارق التونسي محاضر DipIFR"><div><b>د. طارق التونسي — CA, FCCA, ESAA</b>24 ديسمبر 2026 · <a href="https://tarek.one-academy.net/">tarek.one-academy.net</a></div></div>
+
+<p>لو شركتك مأجّرة مقر أو مخزن أو ماكينة، فالمعيار <b>IFRS 16 «عقود الإيجار»</b> بيقول إن الإيجار ده مش مجرد مصروف شهري. المستأجر بيسجّل في الميزانية <b>أصل حق الاستخدام (Right-of-Use Asset)</b> و<b>التزام الإيجار (Lease Liability)</b> من أول يوم في العقد، وبعدها بيحمّل قائمة الدخل <b>إهلاك</b> على الأصل و<b>فايدة</b> على الالتزام.</p>
+
+<div class="box"><b>الفكرة في سطر:</b> عند المستأجر مفيش تفرقة بين إيجار تشغيلي وتمويلي. تقريبًا كل عقد إيجار بيظهر في الميزانية، إلا استثناءين اختياريين هنشرحهم. المعيار ساري على الفترات السنوية اللي بتبدأ من 1 يناير 2019 (<a href="https://www.ifrs.org/issued-standards/list-of-standards/ifrs-16-leases/" target="_blank" rel="noopener">صفحة المعيار على موقع IFRS Foundation</a>).</div>
+
+<h2>إمتى العقد يبقى فيه إيجار؟</h2>
+<p>العقد إيجار، أو فيه إيجار، لو بينقل <b>حق السيطرة على استخدام أصل محدد</b> لفترة زمنية في مقابل عوض. والسيطرة ليها عنصرين لازم يتحققوا مع بعض طول فترة الاستخدام:</p>
+<ul>
+<li>العميل ليه الحق في الحصول على <b>معظم المنافع الاقتصادية</b> من استخدام الأصل.</li>
+<li>العميل ليه الحق في <b>توجيه استخدام</b> الأصل: يتستخدم إزاي وفي إيه.</li>
+</ul>
+<p>ولو العقد فيه جزء إيجار وجزء خدمة، زي إيجار مقر شامل الصيانة، الأصل إن كل مكوّن بيتحاسب لوحده. والمعيار بيدّي المستأجر تيسير عملي: يختار، لكل فئة من الأصول، إنه مايفصلش ويعامل الكل كمكوّن إيجار واحد.</p>
+
+<h2>الاستثناءين: قصير الأجل ومنخفض القيمة</h2>
+<p>المستأجر ممكن يختار إنه مايطبّقش نموذج الأصل والالتزام على نوعين من العقود، ويسجّل دفعاتهم مصروف بالقسط الثابت على مدة الإيجار، أو بأساس منتظم تاني لو بيعبّر أحسن عن نمط المنفعة:</p>
+<ul>
+<li><b>إيجار قصير الأجل:</b> مدته 12 شهر أو أقل في تاريخ بداية الإيجار. والعقد اللي فيه <b>خيار شراء</b> مش قصير الأجل مهما كانت مدته. الاختيار ده بيتاخد لكل فئة أصول.</li>
+<li><b>أصل منخفض القيمة:</b> زي التابلت والكمبيوتر الشخصي وقطع الأثاث المكتبي الصغيرة والتليفونات. التقييم بيكون على قيمة الأصل <b>وهو جديد</b> مهما كان عمره، وبشكل مطلق مش بالنسبة لحجم الشركة. والعربيات ماتدخلش هنا. الاختيار ده بيتاخد لكل عقد لوحده، ونص المعيار نفسه مابيحددش مبلغ بعينه.</li>
+</ul>
+
+<h2>القياس الأولي: الالتزام أولًا وبعده الأصل</h2>
+<p>في تاريخ بداية الإيجار بنحسب <b>التزام الإيجار</b>: القيمة الحالية لدفعات الإيجار اللي لسه مادفعتش. معدل الخصم هو <b>المعدل الضمني في العقد</b> لو ممكن تحديده بسهولة، ولو لأ يبقى <b>معدل الاقتراض الإضافي للمستأجر (Incremental Borrowing Rate)</b>.</p>
+<p>الدفعات اللي بتدخل في الالتزام: الدفعات الثابتة ناقص حوافز الإيجار، الدفعات المتغيّرة المربوطة بمؤشر أو معدل، المبالغ المتوقع سدادها تحت ضمان القيمة المتبقية، سعر ممارسة خيار الشراء لو المستأجر متأكد بدرجة معقولة إنه هيمارسه، وغرامات الإنهاء لو مدة الإيجار محسوبة على أساس الإنهاء.</p>
+<p>و<b>مدة الإيجار</b> هي الفترة غير القابلة للإلغاء، زائد فترات خيار التمديد لو المستأجر متأكد بدرجة معقولة إنه هيمدّد، وفترات خيار الإنهاء لو متأكد بدرجة معقولة إنه مش هينهي.</p>
+<div class="exhibit">
+  <p class="cap">تكلفة أصل حق الاستخدام</p>
+  <p class="ttl">أربع مكوّنات بتتجمع</p>
+  <div class="road">
+    <div class="wk"><span class="b">1</span><h4>التزام الإيجار</h4><p>القياس الأولي للالتزام.</p></div>
+    <div class="wk"><span class="b">2</span><h4>دفعات مقدمة</h4><p>المدفوع في بداية العقد أو قبلها، ناقص الحوافز المستلمة.</p></div>
+    <div class="wk"><span class="b">3</span><h4>تكاليف مباشرة أولية</h4><p>زي عمولة إتمام العقد.</p></div>
+    <div class="wk"><span class="b">4</span><h4>الإزالة والإعادة</h4><p>تقدير تكلفة فك الأصل وإعادة الموقع لحالته.</p></div>
+  </div>
+  <p class="note">الأصل في الغالب مش بيساوي الالتزام: أي دفعة مقدمة أو تكلفة مباشرة بتزوّد الأصل وماتدخلش في الالتزام.</p>
+</div>
+
+<h2>القياس اللاحق: فايدة على الالتزام وإهلاك على الأصل</h2>
+<ul>
+<li><b>الالتزام</b> بيزيد بالفايدة، وبيقل بالدفعات، وبيتعاد قياسه لو حصل تعديل في العقد أو إعادة تقييم.</li>
+<li><b>الأصل</b> بيتقاس بنموذج التكلفة ويتهلك. لو الملكية هتنتقل للمستأجر أو فيه خيار شراء داخل في التكلفة، الإهلاك على <b>العمر الإنتاجي للأصل</b>. غير كده، على <b>الأقصر</b> بين العمر الإنتاجي ومدة الإيجار. واختبار الاضمحلال حسب IAS 36.</li>
+<li><b>الدفعات المتغيّرة اللي مش داخلة في الالتزام</b>، زي نسبة من المبيعات، بتروح على قائمة الدخل.</li>
+<li><b>العرض:</b> الأصل والالتزام بيظهروا بشكل منفصل في الميزانية أو في الإيضاحات، ومصروف الفايدة بيتعرض منفصل عن الإهلاك.</li>
+</ul>
+
+<h2>مثال محلول</h2>
+<p>يوم 1 يناير 2027 شركة أجّرت ماكينة لمدة <b>5 سنين</b> بدفعة سنوية <b>100,000 جنيه</b> بتتدفع آخر كل سنة. المعدل الضمني مش ممكن تحديده بسهولة، ومعدل الاقتراض الإضافي للشركة <b>10%</b>. الشركة دفعت <b>20,000 جنيه</b> تكاليف مباشرة أولية. مفيش خيار شراء، وعمر الماكينة الإنتاجي 8 سنين.</p>
+<ol>
+<li><b>التزام الإيجار:</b> 100,000 × معامل القيمة الحالية لدفعة سنوية لمدة 5 سنين بمعدل 10% (3.7908) = <b>379,079</b>.</li>
+<li><b>أصل حق الاستخدام:</b> 379,079 + 20,000 = <b>399,079</b>.</li>
+<li><b>الإهلاك السنوي:</b> 399,079 ÷ 5 سنين (مدة الإيجار، لأنها أقصر من العمر الإنتاجي) = <b>79,816</b>.</li>
+</ol>
+<div class="exhibit">
+  <p class="cap">جدول التزام الإيجار</p>
+  <p class="ttl">الفايدة 10% على الرصيد الافتتاحي</p>
+  <table class="cmp sm">
+    <thead><tr><th>السنة</th><th class="num">رصيد أول</th><th class="num">فايدة</th><th class="num">دفعة</th><th class="num">رصيد آخر</th></tr></thead>
+    <tbody>
+      <tr><td>2027</td><td class="num">379,079</td><td class="num">37,908</td><td class="num">(100,000)</td><td class="num">316,987</td></tr>
+      <tr><td>2028</td><td class="num">316,987</td><td class="num">31,699</td><td class="num">(100,000)</td><td class="num">248,686</td></tr>
+      <tr><td>2029</td><td class="num">248,686</td><td class="num">24,869</td><td class="num">(100,000)</td><td class="num">173,555</td></tr>
+      <tr><td>2030</td><td class="num">173,555</td><td class="num">17,356</td><td class="num">(100,000)</td><td class="num">90,911</td></tr>
+      <tr><td>2031</td><td class="num">90,911</td><td class="num">9,089</td><td class="num">(100,000)</td><td class="num">0</td></tr>
+      <tr class="total"><td>الإجمالي</td><td class="num"></td><td class="num">120,921</td><td class="num">(500,000)</td><td class="num"></td></tr>
+    </tbody>
+  </table>
+  <p class="note">فايدة 2031 رقم موازنة بسبب التقريب. إجمالي الفايدة = 500,000 − 379,079.</p>
+</div>
+<div class="box">
+<p style="margin:0 0 8px"><b>القيود:</b></p>
+<p class="jr" style="margin:0">1 Jan 2027 — Dr Right-of-use asset 399,079 / Cr Lease liability 379,079 / Cr Cash 20,000<br>31 Dec 2027 — Dr Finance cost 37,908 / Cr Lease liability 37,908<br>31 Dec 2027 — Dr Lease liability 100,000 / Cr Cash 100,000<br>31 Dec 2027 — Dr Depreciation 79,816 / Cr Right-of-use asset 79,816</p>
+</div>
+<p><b>في القوائم المالية آخر 2027:</b> مصروف السنة 117,724 (فايدة 37,908 + إهلاك 79,816) مع إن المدفوع 100,000 بس، لأن الفايدة بتكون أعلى في أول المدة. أصل حق الاستخدام 319,263. والالتزام 316,987 بيتقسم: <b>غير متداول 248,686</b> (الرصيد بعد سنة) و<b>متداول 68,301</b> (الفرق).</p>
+
+<h2>المؤجر باختصار</h2>
+<p>المؤجر لسه بيصنّف كل عقد: <b>إيجار تمويلي</b> لو بينقل معظم المخاطر والمنافع المرتبطة بملكية الأصل، و<b>إيجار تشغيلي</b> لو لأ. يعني التغيير الكبير في IFRS 16، مقارنةً بـ IAS 17 اللي اتلغى، كان عند المستأجر.</p>
+
+<h2>6 أخطاء بتضيّع درجات في أسئلة IFRS 16</h2>
+<ol>
+<li><b>تقسيم الالتزام غلط:</b> المتداول مش دفعة السنة الجاية (100,000). هو الفرق بين رصيد النهارده ورصيد بعد سنة.</li>
+<li><b>الخلط بين الدفع المقدم والمؤخر.</b> لو الدفعة في أول السنة، أول دفعة مابتتخصمش وبتدخل في الأصل مباشرة.</li>
+<li><b>نسيان التكاليف المباشرة الأولية</b> أو إضافتها على الالتزام بدل الأصل.</li>
+<li><b>الإهلاك على العمر الإنتاجي</b> والملكية مش هتنتقل. اسأل نفسك الأول: فيه نقل ملكية أو خيار شراء؟</li>
+<li><b>إدخال دفعة متغيّرة مربوطة بالمبيعات</b> في الالتزام. اللي بيدخل هو المربوط بمؤشر أو معدل بس.</li>
+<li><b>تطبيق استثناء قصير الأجل</b> على عقد فيه خيار شراء.</li>
+</ol>
+<div class="box"><b>تكنيك الامتحان:</b> ارسم جدول الالتزام لسنتين على الأقل حتى لو السؤال عايز سنة واحدة. الرصيد بعد سنة هو اللي هيدّيك تقسيم المتداول وغير المتداول.</div>
+
+<h2>أسئلة شائعة</h2>
+<p><b>هل المستأجر بيصنّف الإيجار تشغيلي أو تمويلي في IFRS 16؟</b><br>لأ. المستأجر بيطبّق نموذج واحد: أصل حق استخدام والتزام إيجار. التصنيف لتمويلي وتشغيلي عند المؤجر بس.</p>
+<p><b>أستخدم أنهي معدل خصم؟</b><br>المعدل الضمني في العقد لو ممكن تحديده بسهولة. لو لأ، معدل الاقتراض الإضافي للمستأجر. وفي الامتحان المعدل في الغالب بيكون معطى في السؤال.</p>
+<p><b>هل لازم أطبّق استثناء الإيجار قصير الأجل؟</b><br>لأ، ده اختيار. لو المستأجر اختاره بيطبّقه على فئة الأصول كلها، وبيسجّل الدفعات مصروف على مدة الإيجار.</p>
+
+<h2>عايز تتقن IFRS 16 قبل امتحان يونيو 2027؟</h2>
+<p>عقود الإيجار جزء من منهج ACCA DipIFR، وأسئلتها بتجمع بين الحساب والشرح. في دفعة <b>امتحان يونيو 2027</b> مع د. طارق التونسي — CA · FCCA · ESAA، بخبرة عملية 20+ سنة و10+ سنين تدريس، بنشرح المعيار بالتطبيق ونحل عليه أسئلة امتحانات كاملة للمستأجر والمؤجر والبيع مع إعادة الاستئجار. أكتر من 5,000 دارس خلال 10 سنين، ومتوسط نسبة النجاح في دفعاتنا بيوصل إلى 69%. وشرح المعيار بالفيديو على <a href="https://www.youtube.com/@Dr.TarekEltonsy" target="_blank" rel="noopener">قناة د. طارق التونسي على يوتيوب</a>.</p>
+<a class="cta" href="https://wa.me/201050906103?text=%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%B9%D8%B1%D9%81%20%D8%AA%D9%81%D8%A7%D8%B5%D9%8A%D9%84%20%D8%AF%D8%A8%D9%84%D9%88%D9%85%D8%A9%20DipIFR%20%28%D9%85%D9%86%20%D9%85%D9%82%D8%A7%D9%84%20IFRS%2016%20%D8%B9%D9%82%D9%88%D8%AF%20%D8%A7%D9%84%D8%A5%D9%8A%D8%AC%D8%A7%D8%B1%29" target="_blank" rel="noopener">اسأل على واتساب 01050906103</a>
+<p>اقرأ كمان: <a href="/blog/ifrs15-five-step-model/">IFRS 15: الخطوات الخمس بمثال محلول</a> · <a href="/blog/dipifr-pass-first-time/">خطة مذاكرة DipIFR لحد يونيو 2027</a> · <a href="/blog/">كل المقالات</a></p>
+</article>
+
+<!-- ================= ENGLISH ================= -->
+<article id="en" lang="en" dir="ltr" hidden>
+<p class="crumb"><a href="https://tarek.one-academy.net/#en">Dr. Tarek Eltonsy — ACCA DipIFR</a> › <a href="/blog/#en">Articles</a></p>
+<h1>IFRS 16 Leases Explained: Right-of-Use Asset and Lease Liability with a Worked Example</h1>
+<div class="by"><img src="../../ads/tarek_photo.jpg" alt="Dr. Tarek Eltonsy, DipIFR instructor"><div><b>Dr. Tarek Eltonsy — CA, FCCA, ESAA</b>24 December 2026 · <a href="https://tarek.one-academy.net/#en">tarek.one-academy.net</a></div></div>
+
+<p>If your company rents an office, a warehouse or a machine, <b>IFRS 16 Leases</b> says that rent is more than a monthly expense. From the first day of the contract the lessee puts a <b>right-of-use asset</b> and a <b>lease liability</b> on its balance sheet, and then charges profit or loss with <b>depreciation</b> on the asset and <b>interest</b> on the liability.</p>
+
+<div class="box"><b>The idea in one line:</b> a lessee does not split leases into operating and finance. Almost every lease appears on the balance sheet, apart from two optional exemptions explained below. The standard applies to annual periods beginning on or after 1 January 2019 (<a href="https://www.ifrs.org/issued-standards/list-of-standards/ifrs-16-leases/" target="_blank" rel="noopener">the standard's page on the IFRS Foundation site</a>).</div>
+
+<h2>When does a contract contain a lease?</h2>
+<p>A contract is, or contains, a lease if it conveys the <b>right to control the use of an identified asset</b> for a period of time in exchange for consideration. Control has two elements, and both must hold throughout the period of use:</p>
+<ul>
+<li>The customer has the right to obtain <b>substantially all the economic benefits</b> from using the asset.</li>
+<li>The customer has the right to <b>direct the use</b> of the asset: how and for what purpose it is used.</li>
+</ul>
+<p>Where a contract has a lease part and a service part, such as office rent that includes maintenance, the starting point is to account for each component separately. The standard gives lessees a practical expedient: they may choose, by class of underlying asset, not to separate them and to treat the whole as a single lease component.</p>
+
+<h2>The two exemptions: short-term and low-value</h2>
+<p>A lessee may choose not to apply the asset-and-liability model to two kinds of lease, and instead expense the payments on a straight-line basis over the lease term, or on another systematic basis if that better reflects the pattern of benefit:</p>
+<ul>
+<li><b>Short-term leases:</b> a lease term of 12 months or less at the commencement date. A lease with a <b>purchase option</b> is not short-term, whatever its length. This choice is made by class of underlying asset.</li>
+<li><b>Low-value assets:</b> such as tablets, personal computers, small items of office furniture and telephones. The test looks at the asset's value <b>when new</b>, whatever its age, and in absolute terms rather than relative to the size of the company. Cars do not qualify. This choice is made lease by lease, and the text of the standard itself sets no specific amount.</li>
+</ul>
+
+<h2>Initial measurement: the liability first, then the asset</h2>
+<p>At the commencement date we measure the <b>lease liability</b>: the present value of the lease payments not yet paid. The discount rate is the <b>interest rate implicit in the lease</b> if it can be readily determined; if not, it is the <b>lessee's incremental borrowing rate</b>.</p>
+<p>The payments that go into the liability are fixed payments less lease incentives, variable payments that depend on an index or a rate, amounts expected to be payable under residual value guarantees, the exercise price of a purchase option the lessee is reasonably certain to exercise, and termination penalties where the lease term assumes termination.</p>
+<p>The <b>lease term</b> is the non-cancellable period, plus periods covered by an extension option the lessee is reasonably certain to exercise, and periods covered by a termination option it is reasonably certain not to exercise.</p>
+<div class="exhibit">
+  <p class="cap">COST OF THE RIGHT-OF-USE ASSET</p>
+  <p class="ttl">Four components added together</p>
+  <div class="road">
+    <div class="wk"><span class="b">1</span><h4>Lease liability</h4><p>Its initial measurement.</p></div>
+    <div class="wk"><span class="b">2</span><h4>Advance payments</h4><p>Paid at or before commencement, less incentives received.</p></div>
+    <div class="wk"><span class="b">3</span><h4>Initial direct costs</h4><p>Such as a commission to obtain the lease.</p></div>
+    <div class="wk"><span class="b">4</span><h4>Dismantling</h4><p>Estimated cost of removing the asset and restoring the site.</p></div>
+  </div>
+  <p class="note">The asset usually does not equal the liability: an advance payment or a direct cost increases the asset and never enters the liability.</p>
+</div>
+
+<h2>Subsequent measurement: interest on the liability, depreciation on the asset</h2>
+<ul>
+<li><b>The liability</b> goes up with interest, goes down with payments, and is remeasured for lease modifications and reassessments.</li>
+<li><b>The asset</b> is carried under the cost model and depreciated. If ownership transfers to the lessee, or a purchase option is reflected in the cost, depreciate over the <b>asset's useful life</b>. Otherwise use the <b>shorter</b> of the useful life and the lease term. Impairment follows IAS 36.</li>
+<li><b>Variable payments not included in the liability</b>, such as a percentage of sales, go to profit or loss.</li>
+<li><b>Presentation:</b> the asset and the liability are shown separately on the balance sheet or in the notes, and interest expense is presented separately from depreciation.</li>
+</ul>
+
+<h2>A worked example</h2>
+<p>On 1 January 2027 a company leases a machine for <b>5 years</b> at <b>EGP 100,000</b> a year, paid at the end of each year. The implicit rate cannot be readily determined, and the company's incremental borrowing rate is <b>10%</b>. The company pays initial direct costs of <b>EGP 20,000</b>. There is no purchase option, and the machine's useful life is 8 years.</p>
+<ol>
+<li><b>Lease liability:</b> 100,000 × the 5-year annuity factor at 10% (3.7908) = <b>379,079</b>.</li>
+<li><b>Right-of-use asset:</b> 379,079 + 20,000 = <b>399,079</b>.</li>
+<li><b>Annual depreciation:</b> 399,079 ÷ 5 years (the lease term, as it is shorter than the useful life) = <b>79,816</b>.</li>
+</ol>
+<div class="exhibit">
+  <p class="cap">LEASE LIABILITY SCHEDULE</p>
+  <p class="ttl">Interest at 10% on the opening balance</p>
+  <table class="cmp sm">
+    <thead><tr><th>Year</th><th class="num">Opening</th><th class="num">Interest</th><th class="num">Payment</th><th class="num">Closing</th></tr></thead>
+    <tbody>
+      <tr><td>2027</td><td class="num">379,079</td><td class="num">37,908</td><td class="num">(100,000)</td><td class="num">316,987</td></tr>
+      <tr><td>2028</td><td class="num">316,987</td><td class="num">31,699</td><td class="num">(100,000)</td><td class="num">248,686</td></tr>
+      <tr><td>2029</td><td class="num">248,686</td><td class="num">24,869</td><td class="num">(100,000)</td><td class="num">173,555</td></tr>
+      <tr><td>2030</td><td class="num">173,555</td><td class="num">17,356</td><td class="num">(100,000)</td><td class="num">90,911</td></tr>
+      <tr><td>2031</td><td class="num">90,911</td><td class="num">9,089</td><td class="num">(100,000)</td><td class="num">0</td></tr>
+      <tr class="total"><td>Total</td><td class="num"></td><td class="num">120,921</td><td class="num">(500,000)</td><td class="num"></td></tr>
+    </tbody>
+  </table>
+  <p class="note">The 2031 interest is a balancing figure because of rounding. Total interest = 500,000 − 379,079.</p>
+</div>
+<div class="box">
+<p style="margin:0 0 8px"><b>Entries:</b></p>
+<p class="jr" style="margin:0">1 Jan 2027 — Dr Right-of-use asset 399,079 / Cr Lease liability 379,079 / Cr Cash 20,000<br>31 Dec 2027 — Dr Finance cost 37,908 / Cr Lease liability 37,908<br>31 Dec 2027 — Dr Lease liability 100,000 / Cr Cash 100,000<br>31 Dec 2027 — Dr Depreciation 79,816 / Cr Right-of-use asset 79,816</p>
+</div>
+<p><b>In the financial statements at the end of 2027:</b> the expense for the year is 117,724 (interest 37,908 + depreciation 79,816) although only 100,000 was paid, because interest is higher in the early years. The right-of-use asset is 319,263. The liability of 316,987 is split into <b>non-current 248,686</b> (the balance one year later) and <b>current 68,301</b> (the difference).</p>
+
+<h2>The lessor in brief</h2>
+<p>A lessor still classifies each lease: a <b>finance lease</b> if it transfers substantially all the risks and rewards incidental to ownership of the asset, and an <b>operating lease</b> if it does not. So the big change in IFRS 16, compared with IAS 17 which it replaced, was on the lessee's side.</p>
+
+<h2>Six mistakes that cost marks in IFRS 16 questions</h2>
+<ol>
+<li><b>Splitting the liability wrongly:</b> the current portion is not next year's payment (100,000). It is the difference between today's balance and the balance one year later.</li>
+<li><b>Mixing up payments in advance and in arrears.</b> If payment is at the start of the year, the first payment is not discounted and goes straight into the asset.</li>
+<li><b>Forgetting initial direct costs</b>, or adding them to the liability instead of the asset.</li>
+<li><b>Depreciating over the useful life</b> when ownership does not transfer. Ask first: is there a transfer of ownership or a purchase option?</li>
+<li><b>Putting a sales-based variable payment</b> into the liability. Only payments that depend on an index or a rate go in.</li>
+<li><b>Applying the short-term exemption</b> to a lease with a purchase option.</li>
+</ol>
+<div class="box"><b>Exam technique:</b> draw the liability schedule for at least two years, even if the question asks for one. The balance a year later is what gives you the current and non-current split.</div>
+
+<h2>FAQ</h2>
+<p><b>Does a lessee classify leases as operating or finance under IFRS 16?</b><br>No. A lessee applies one model: a right-of-use asset and a lease liability. The finance and operating classification is for lessors only.</p>
+<p><b>Which discount rate do I use?</b><br>The rate implicit in the lease if it can be readily determined. If not, the lessee's incremental borrowing rate. In the exam the rate is usually given in the question.</p>
+<p><b>Do I have to apply the short-term lease exemption?</b><br>No, it is a choice. A lessee that takes it applies it to the whole class of underlying asset and expenses the payments over the lease term.</p>
+
+<h2>Want to master IFRS 16 before the June 2027 exam?</h2>
+<p>Leases are part of the ACCA DipIFR syllabus, and the questions mix calculation with explanation. In the <b>June 2027 exam</b> intake with Dr. Tarek Eltonsy — CA · FCCA · ESAA, with 20+ years of practice and 10+ years teaching, we teach the standard through application and work full exam questions on lessees, lessors and sale and leaseback. 5,000+ students in 10 years, and a cohort pass rate that reaches 69%. The video explanation of the standard (in Arabic) is on <a href="https://www.youtube.com/@Dr.TarekEltonsy" target="_blank" rel="noopener">Dr. Tarek Eltonsy's YouTube channel</a>.</p>
+<a class="cta" href="https://wa.me/201050906103?text=I%20want%20details%20of%20the%20DipIFR%20course%20%28from%20the%20IFRS%2016%20leases%20article%29" target="_blank" rel="noopener">WhatsApp +20 105 090 6103</a>
+<p>Read next: <a href="/blog/ifrs15-five-step-model/#en">IFRS 15: the five-step model with a worked example</a> · <a href="/blog/dipifr-pass-first-time/#en">A DipIFR study plan to June 2027</a> · <a href="/blog/#en">All articles</a></p>
+</article>
+
+<footer>ONE Academy · www.one-academy.net · <a href="https://tarek.one-academy.net/">tarek.one-academy.net</a></footer>
+</div>
+<script>
+function setLang(l){document.documentElement.lang=l;document.documentElement.dir=l==='ar'?'rtl':'ltr';document.getElementById('ar').hidden=l!=='ar';document.getElementById('en').hidden=l!=='en';document.getElementById('btn-ar').setAttribute('aria-pressed',l==='ar');document.getElementById('btn-en').setAttribute('aria-pressed',l==='en');try{localStorage.setItem('tarek-lang',l)}catch(e){}}
+try{var l=location.hash==='#en'?'en':(localStorage.getItem('tarek-lang')||'ar');if(l==='en')setLang('en')}catch(e){}
+</script>
+</body>
+</html>
