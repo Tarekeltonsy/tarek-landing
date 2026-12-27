@@ -61,5 +61,9 @@
     <xhtml:link rel="alternate" hreflang="ar" href="https://tarek.one-academy.net/blog/ifrs16-leases-explained/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://tarek.one-academy.net/blog/ifrs16-leases-explained/#en"/>
   </url>
-  <url><loc>https://tarek.one-academy.net/blog/</loc><lastmod>2026-12-24</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://tarek.one-academy.net/blog/ifrs9-financial-instruments-explained/</loc><lastmod>2026-12-27</lastmod><changefreq>monthly</changefreq><priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://tarek.one-academy.net/blog/ifrs9-financial-instruments-explained/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tarek.one-academy.net/blog/ifrs9-financial-instruments-explained/#en"/>
+  </url>
+  <url><loc>https://tarek.one-academy.net/blog/</loc><lastmod>2026-12-27</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
 </urlset>

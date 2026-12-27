@@ -1,0 +1,345 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>شرح IFRS 9 الأدوات المالية: التصنيف والقياس وخسائر الائتمان المتوقعة بمثال محلول | IFRS 9 Financial Instruments Explained — د. طارق التونسي</title>
+<meta name="description" content="شرح IFRS 9 بالعربي: تصنيف الأصول المالية باختبار نموذج الأعمال و SPPI، التكلفة المستهلكة و FVOCI و FVTPL، خسائر الائتمان المتوقعة والمراحل الثلاثة، مثال محلول بالأرقام، والأخطاء اللي بتضيّع درجات في امتحان DipIFR — بقلم د. طارق التونسي، FCCA.">
+<link rel="canonical" href="https://tarek.one-academy.net/blog/ifrs9-financial-instruments-explained/">
+<meta name="robots" content="index,follow">
+<meta property="og:type" content="article">
+<meta property="og:title" content="شرح IFRS 9 الأدوات المالية: التصنيف والقياس وخسائر الائتمان المتوقعة بمثال محلول">
+<meta property="og:description" content="شرح IFRS 9 بالعربي: تصنيف الأصول المالية باختبار نموذج الأعمال و SPPI، التكلفة المستهلكة و FVOCI و FVTPL، خسائر الائتمان المتوقعة والمراحل الثلاثة، مثال محلول بالأرقام، والأخطاء اللي بتضيّع درجات في امتحان DipIFR — بقلم د. طارق التونسي، FCCA.">
+<meta property="og:url" content="https://tarek.one-academy.net/blog/ifrs9-financial-instruments-explained/">
+<meta property="og:image" content="https://tarek.one-academy.net/ads/dipifr_square.jpg">
+<meta property="og:locale" content="ar_EG">
+<meta property="article:published_time" content="2026-12-27">
+<meta property="article:author" content="https://www.linkedin.com/in/tarek-eltonsy-ca-fcca-esaa-07493988/">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="alternate" hreflang="ar" href="https://tarek.one-academy.net/blog/ifrs9-financial-instruments-explained/">
+<link rel="alternate" hreflang="en" href="https://tarek.one-academy.net/blog/ifrs9-financial-instruments-explained/#en">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Almarai:wght@400;700;800&family=Montserrat:wght@500;700;900&display=swap">
+<script type="application/ld+json">
+{"@context": "https://schema.org", "@type": "Article", "headline": "شرح IFRS 9 الأدوات المالية: التصنيف والقياس وخسائر الائتمان المتوقعة بمثال محلول", "alternativeHeadline": "IFRS 9 Financial Instruments Explained: Classification, Measurement and Expected Credit Losses with a Worked Example", "inLanguage": ["ar", "en"], "datePublished": "2026-12-27", "dateModified": "2026-12-27", "mainEntityOfPage": "https://tarek.one-academy.net/blog/ifrs9-financial-instruments-explained/", "image": "https://tarek.one-academy.net/ads/dipifr_square.jpg", "author": {"@type": "Person", "@id": "https://tarek.one-academy.net/#tarek", "name": "Tarek Eltonsy", "alternateName": "طارق التونسي", "url": "https://tarek.one-academy.net/", "sameAs": ["https://www.linkedin.com/in/tarek-eltonsy-ca-fcca-esaa-07493988/", "https://www.youtube.com/@Dr.TarekEltonsy", "https://www.instagram.com/tarekeltonsy.acca.esaa", "https://www.tiktok.com/@tarekeltonsy85", "https://www.facebook.com/738864655971110"]}, "publisher": {"@type": "EducationalOrganization", "name": "ONE Academy", "url": "https://www.one-academy.net", "logo": {"@type": "ImageObject", "url": "https://tarek.one-academy.net/ads/logo_small.png"}}, "about": ["IFRS 9", "Financial Instruments", "ACCA DipIFR"], "keywords": "IFRS 9 بالعربي, الأدوات المالية, خسائر الائتمان المتوقعة, التكلفة المستهلكة, اختبار SPPI, شرح IFRS 9, DipIFR, IFRS 9 explained, expected credit losses, amortised cost, FVOCI"}
+</script>
+<script type="application/ld+json">
+{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "د. طارق التونسي — DipIFR", "item": "https://tarek.one-academy.net/"}, {"@type": "ListItem", "position": 2, "name": "مقالات", "item": "https://tarek.one-academy.net/blog/"}, {"@type": "ListItem", "position": 3, "name": "IFRS 9: الأدوات المالية", "item": "https://tarek.one-academy.net/blog/ifrs9-financial-instruments-explained/"}]}
+</script>
+<script type="application/ld+json">
+{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "إيه الفرق بين IFRS 9 و IAS 39 في الاضمحلال؟", "acceptedAnswer": {"@type": "Answer", "text": "IFRS 9 بيطبّق نموذج خسائر الائتمان المتوقعة: المخصص بيتكوّن من أول تاريخ تقرير، من غير ما تستنى حدث خسارة يحصل."}}, {"@type": "Question", "name": "هل ينفع أغيّر تصنيف الأسهم من FVOCI لـ FVTPL بعدين؟", "acceptedAnswer": {"@type": "Answer", "text": "لأ. الاختيار بيتاخد عند الاعتراف الأولي وغير قابل للرجوع فيه."}}, {"@type": "Question", "name": "مخصص العملاء بيتحسب إزاي؟", "acceptedAnswer": {"@type": "Answer", "text": "بالطريقة المبسّطة: خسائر العمر كله من أول يوم، وفي الغالب بمصفوفة مخصصات حسب شرائح التأخير."}}]}
+</script>
+<style>
+:root{--navy:#09142a;--navy-2:#0f1c3a;--panel:#111f40;--line:rgba(227,197,122,.28);--gold:#e3c57a;--ivory:#f6f1e6;--muted:#b9c0d3;--wa:#25d366;--ar:'Almarai','Segoe UI',Tahoma,sans-serif;--lat:'Montserrat','Segoe UI',Arial,sans-serif;color-scheme:dark}
+*{box-sizing:border-box}
+body{margin:0;background:var(--navy);color:var(--ivory);font-family:var(--ar);font-size:17.5px;line-height:1.75}
+html[lang=en] body{font-family:var(--lat);font-size:16.5px}
+.wrap{max-width:820px;margin:0 auto;padding:0 18px}
+header{padding:18px 0;display:flex;align-items:center;justify-content:space-between;gap:16px}
+header img{height:48px;width:auto}
+.lang{display:flex;gap:6px;background:var(--navy-2);border:1px solid var(--line);border-radius:30px;padding:4px}
+.lang button{background:transparent;border:0;color:var(--muted);font:700 13px var(--lat);padding:6px 12px;border-radius:24px;cursor:pointer}
+.lang button[aria-pressed=true]{background:var(--gold);color:var(--navy)}
+.crumb{font-size:14px;color:var(--muted);margin:6px 0 18px}.crumb a{color:var(--gold);text-decoration:none}
+h1{font-size:clamp(26px,4vw,38px);line-height:1.3;margin:0 0 10px;font-weight:800}
+.by{display:flex;align-items:center;gap:14px;margin:0 0 28px;color:var(--muted);font-size:15px}
+.by img{width:56px;height:56px;border-radius:50%;object-fit:cover;object-position:top;border:2px solid var(--gold)}
+.by b{color:var(--ivory);display:block;font-size:16px}
+h2{font-size:clamp(21px,3vw,27px);font-weight:800;margin:36px 0 12px}
+h2::after{content:"";display:block;width:56px;height:3px;background:var(--gold);margin-top:8px;border-radius:3px}
+p{margin:0 0 16px}
+ol,ul{padding-inline-start:22px;margin:0 0 16px}li{margin-bottom:12px}
+li b,p b{color:var(--gold)}
+.box{background:var(--panel);border:1px solid var(--line);border-inline-start:4px solid var(--gold);border-radius:12px;padding:16px 18px;margin:0 0 18px}
+.cta{display:inline-flex;align-items:center;gap:10px;background:var(--wa);color:#06220f;text-decoration:none;font-weight:800;font-size:17px;padding:13px 22px;border-radius:40px;margin:6px 0 24px}
+a{color:var(--gold)}
+footer{color:var(--muted);font-size:14px;text-align:center;padding:30px 0 40px;font-family:var(--lat);border-top:1px solid var(--line);margin-top:30px}
+[hidden]{display:none!important}
+.exhibit{background:var(--navy-2);border:1px solid var(--line);border-radius:14px;padding:18px 18px 20px;margin:24px 0}
+.exhibit .cap{font:800 12px var(--lat);color:var(--gold);letter-spacing:.08em;margin:0 0 4px}
+.exhibit .ttl{font-weight:800;font-size:18px;margin:0 0 15px}
+.exhibit .note{font-size:13.5px;color:var(--muted);margin:14px 0 0;line-height:1.6}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:10px}
+.stat{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:16px 8px;text-align:center}
+.stat .n{font:900 26px var(--lat);color:var(--gold);line-height:1}
+.stat .l{font-size:12.5px;color:var(--muted);margin-top:7px;line-height:1.35}
+.road{display:grid;grid-template-columns:repeat(4,1fr);gap:10px}
+.wk{background:var(--panel);border:1px solid var(--line);border-top:3px solid var(--gold);border-radius:12px;padding:14px 13px}
+.wk .b{display:inline-block;background:var(--gold);color:var(--navy);font:900 11px var(--lat);padding:3px 11px;border-radius:20px;margin-bottom:9px}
+.wk h4{margin:0 0 6px;font-size:15px;font-weight:800}
+.wk p{margin:0;font-size:13px;color:var(--muted);line-height:1.55}
+.cmp{width:100%;border-collapse:collapse;font-size:14.5px}
+.cmp th,.cmp td{padding:11px 12px;border-bottom:1px solid rgba(255,255,255,.09);text-align:start;vertical-align:top}
+.cmp th{color:var(--gold);font-weight:800;font-size:13px}
+.cmp tbody tr td:first-child{font-weight:800;color:var(--ivory)}
+.cmp tbody tr:first-child{background:rgba(227,197,122,.06)}
+@media(max-width:620px){.stats{grid-template-columns:repeat(2,1fr)}.road{grid-template-columns:1fr 1fr}.cmp{font-size:12.5px}.cmp th,.cmp td{padding:8px 7px}}
+</style>
+<style>
+.road.five{grid-template-columns:repeat(5,1fr)}
+.cmp td.num,.cmp th.num{text-align:end;font-family:var(--lat);white-space:nowrap}
+.cmp tbody tr:first-child{background:transparent}
+.cmp tbody tr.total{background:rgba(227,197,122,.06)}
+.cmp tbody tr.total td{font-weight:800;color:var(--gold)}
+.jr{font-family:var(--lat);font-size:14.5px;line-height:1.9;direction:ltr;text-align:left}
+@media(max-width:620px){.road.five{grid-template-columns:1fr 1fr}.cmp.sm{font-size:11.5px}.cmp.sm th,.cmp.sm td{padding:7px 4px}.jr{font-size:12.5px}}
+</style>
+<script>
+window.TRK={meta:"2096986014415457",openai:"EsMUDS8M1rASqqkWfB3HbR"};
+(function(){
+  if(TRK.meta){!function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,document,'script','https://connect.facebook.net/en_US/fbevents.js');fbq('init',TRK.meta);fbq('track','PageView');}
+  if(TRK.openai){!function(w,d,s,u){if(w.oaiq)return;var q=function(){q.q.push(arguments)};q.q=[];w.oaiq=q;var j=d.createElement(s);j.async=1;j.src=u;var f=d.getElementsByTagName(s)[0];f.parentNode.insertBefore(j,f)}(window,document,"script","https://bzrcdn.openai.com/sdk/oaiq.min.js");oaiq("init",{pixelId:TRK.openai});}
+  document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[href*="wa.me"]');if(!a)return;var src=(location.search.match(/utm_source=([^&]+)/)||[])[1]||'direct';try{if(window.fbq)fbq('track','Lead',{content_name:'whatsapp_click',source:src});}catch(x){}try{if(window.oaiq)oaiq('measure','lead_created',{type:'customer_action'},{event_id:'wa_'+Date.now()+'_'+Math.random().toString(36).slice(2,8)});}catch(x){}try{if(window.gtag)gtag('event','whatsapp_click',{source:src});}catch(x){}},true);
+})();
+
+/* Metricool web tracking */
+(function(){function loadScript(a){var b=document.getElementsByTagName("head")[0],c=document.createElement("script");c.type="text/javascript",c.src="https://tracker.metricool.com/resources/be.js",c.onreadystatechange=a,c.onload=a,b.appendChild(c)}loadScript(function(){try{beTracker.t({hash:"37c1e0338dd74dedaec018aa0d12059c"})}catch(e){}});})();
+</script>
+</head>
+<body>
+<div class="wrap">
+<header>
+  <a href="https://tarek.one-academy.net/"><img src="../../ads/logo_small.png" alt="ONE Academy"></a>
+  <div class="lang" role="group" aria-label="Language">
+    <button id="btn-ar" aria-pressed="true" onclick="setLang('ar')">عربي</button>
+    <button id="btn-en" aria-pressed="false" onclick="setLang('en')">EN</button>
+  </div>
+</header>
+
+<!-- ================= ARABIC ================= -->
+<article id="ar" lang="ar" dir="rtl">
+<p class="crumb"><a href="https://tarek.one-academy.net/">د. طارق التونسي — دبلومة DipIFR</a> › <a href="/blog/">مقالات</a></p>
+<h1>شرح IFRS 9 الأدوات المالية: التصنيف والقياس وخسائر الائتمان المتوقعة بمثال محلول</h1>
+<div class="by"><img src="../../ads/tarek_photo.jpg" alt="د. طارق التونسي محاضر DipIFR"><div><b>د. طارق التونسي — CA, FCCA, ESAA</b>27 ديسمبر 2026 · <a href="https://tarek.one-academy.net/">tarek.one-academy.net</a></div></div>
+
+<p>أي شركة عندها عملاء مدينين، وديعة، سندات، أسهم في شركة تانية أو قرض من بنك، يبقى عندها <b>أدوات مالية</b>. والمعيار <b>IFRS 9 «الأدوات المالية»</b> بيجاوب على سؤالين: الأصل أو الالتزام المالي ده <b>يتقاس بإيه</b> (تكلفة مستهلكة ولا قيمة عادلة)؟ و<b>إمتى أعترف بخسارة ائتمان</b> عليه؟ والإجابة على السؤال التاني اتغيّرت تمامًا: الخسارة بتتسجّل وهي <b>متوقعة</b>، مش لما تحصل.</p>
+
+<div class="box"><b>الفكرة في سطر:</b> تصنيف الأصل المالي بيتحدد باختبارين: <b>نموذج الأعمال</b> و<b>خصائص التدفقات النقدية التعاقدية</b>. والاضمحلال بنموذج <b>خسائر الائتمان المتوقعة (Expected Credit Losses)</b>. المعيار ساري على الفترات السنوية اللي بتبدأ من 1 يناير 2018، وحل محل IAS 39 (<a href="https://www.ifrs.org/issued-standards/list-of-standards/ifrs-9-financial-instruments/" target="_blank" rel="noopener">صفحة المعيار على موقع IFRS Foundation</a>).</div>
+
+<h2>تصنيف الأصول المالية: اختبارين</h2>
+<p>أدوات الدين، زي السندات والقروض والعملاء، بتتصنّف بسؤالين:</p>
+<ul>
+<li><b>اختبار نموذج الأعمال (Business Model):</b> الشركة ماسكة الأصول دي ليه؟ عشان تحصّل تدفقاتها التعاقدية، ولا تحصّل وتبيع، ولا للمتاجرة؟ التقييم ده بيتعمل على مستوى المحفظة، مش على كل أصل لوحده.</li>
+<li><b>اختبار SPPI:</b> هل التدفقات التعاقدية <b>أصل المبلغ وفايدة عليه بس</b> (Solely Payments of Principal and Interest)؟</li>
+</ul>
+<div class="exhibit">
+  <p class="cap">فئات القياس الثلاثة</p>
+  <p class="ttl">أدوات الدين حسب نتيجة الاختبارين</p>
+  <table class="cmp sm">
+    <thead><tr><th>الفئة</th><th>الشرط</th><th>المعالجة</th></tr></thead>
+    <tbody>
+      <tr><td>التكلفة المستهلكة (Amortised Cost)</td><td>SPPI + الاحتفاظ للتحصيل</td><td>فايدة بمعدل الفايدة الفعلي في الأرباح والخسائر</td></tr>
+      <tr><td>FVOCI</td><td>SPPI + التحصيل والبيع</td><td>الفايدة والاضمحلال وفروق العملة في الأرباح والخسائر، وباقي تغيّر القيمة العادلة في OCI ويتحوّل للأرباح والخسائر عند الاستبعاد</td></tr>
+      <tr><td>FVTPL</td><td>أي أصل غير كده</td><td>كل تغيّر القيمة العادلة في الأرباح والخسائر</td></tr>
+    </tbody>
+  </table>
+  <p class="note">وفيه خيار القيمة العادلة: الشركة ممكن تصنّف الأصل FVTPL عند الاعتراف الأولي لو ده بيلغي أو بيقلل عدم تطابق محاسبي.</p>
+</div>
+
+<h2>الاستثمار في أسهم: اختيار واحد مالوش رجوع</h2>
+<p>السهم مافيهوش أصل مبلغ وفايدة، فمابيعدّيش اختبار SPPI، والأصل إنه يتقاس <b>FVTPL</b>. لكن لو السهم <b>مش محتفَظ بيه للمتاجرة</b>، الشركة ممكن تاخد عند الاعتراف الأولي اختيار <b>غير قابل للرجوع فيه</b> إنها تعرض تغيّرات القيمة العادلة في <b>OCI</b>. في الحالة دي:</p>
+<ul>
+<li>توزيعات الأرباح بتفضل في الأرباح والخسائر.</li>
+<li>الرصيد المتراكم في OCI <b>مابيتحوّلش للأرباح والخسائر</b> حتى عند البيع. ودي عكس أدوات الدين FVOCI.</li>
+<li>مفيش اختبار اضمحلال على الأسهم: نموذج الخسائر المتوقعة بيتطبق على أدوات الدين بس.</li>
+</ul>
+
+<h2>القياس الأولي، الالتزامات، وإعادة التصنيف</h2>
+<ul>
+<li><b>القياس الأولي:</b> بالقيمة العادلة، مضاف ليها تكاليف المعاملة (أو مخصوم منها في حالة الالتزام) لو البند مش FVTPL. في FVTPL تكاليف المعاملة مابتدخلش في القياس.</li>
+<li><b>الالتزامات المالية:</b> معظمها بالتكلفة المستهلكة. FVTPL للالتزامات المحتفظ بيها للمتاجرة والمشتقات واللي الشركة اختارت تصنّفها كده. وفي الاختيار ده، الجزء من تغيّر القيمة العادلة اللي سببه <b>مخاطر ائتمان الشركة نفسها</b> بيتعرض في OCI.</li>
+<li><b>إعادة التصنيف:</b> الأصول المالية بتتعاد تصنيفها بس لو <b>نموذج الأعمال اتغيّر</b>، وبأثر مستقبلي. الالتزامات مابتتعادش تصنيفها.</li>
+</ul>
+
+<h2>الاضمحلال: خسائر الائتمان المتوقعة</h2>
+<p>النموذج بيتطبق على أدوات الدين بالتكلفة المستهلكة و FVOCI، ومديني عقود الإيجار، وأصول العقود (IFRS 15)، وبعض ارتباطات القروض وعقود الضمان المالي. والخسارة المتوقعة تقدير <b>مرجّح بالاحتمالات</b>، مخصوم بمعدل الفايدة الفعلي، ومبني على معلومات معقولة ومؤيَّدة.</p>
+<p>النموذج العام معروف في الممارسة بـ «المراحل الثلاثة»:</p>
+<div class="exhibit">
+  <p class="cap">النموذج العام</p>
+  <p class="ttl">المخصص والفايدة في كل مرحلة</p>
+  <table class="cmp sm">
+    <thead><tr><th>المرحلة</th><th>المخصص</th><th>إيراد الفايدة على</th></tr></thead>
+    <tbody>
+      <tr><td>1 — مفيش زيادة جوهرية في مخاطر الائتمان</td><td>خسائر 12 شهر</td><td>إجمالي القيمة الدفترية</td></tr>
+      <tr><td>2 — زيادة جوهرية في مخاطر الائتمان</td><td>خسائر العمر كله</td><td>إجمالي القيمة الدفترية</td></tr>
+      <tr><td>3 — الأصل مضمحل ائتمانيًا</td><td>خسائر العمر كله</td><td>الصافي بعد المخصص</td></tr>
+    </tbody>
+  </table>
+  <p class="note">فيه افتراض قابل للدحض إن مخاطر الائتمان زادت جوهريًا لو الدفعات اتأخرت أكتر من 30 يوم.</p>
+</div>
+<p><b>خسائر 12 شهر</b> مش العجز النقدي المتوقع في الـ 12 شهر الجايين. هي الجزء من خسائر العمر كله اللي ناتج عن <b>حالات تعثّر ممكن تحصل خلال 12 شهر</b> بعد تاريخ التقرير.</p>
+<p><b>الطريقة المبسّطة:</b> العملاء وأصول العقود اللي مافيهاش مكوّن تمويل مهم بيتحسب عليهم مخصص بخسائر <b>العمر كله</b> من أول يوم، من غير متابعة مراحل. وعمليًا ده بيتعمل بـ <b>مصفوفة مخصصات (Provision Matrix)</b>: نسبة خسارة لكل شريحة تأخير، مبنية على الخبرة التاريخية ومعدّلة بالظروف الحالية والمتوقعة.</p>
+
+<h2>مثال محلول: سند بالتكلفة المستهلكة</h2>
+<p>يوم 1 يناير 2027 شركة اشترت سند قيمته الاسمية <b>1,000,000 جنيه</b> بسعر 940,000 ودفعت تكاليف معاملة 8,458. الكوبون <b>6%</b> بيتحصّل آخر كل سنة، والسند بيتسدد بالقيمة الاسمية بعد 3 سنين. الشركة ناوية تحتفظ بيه للتحصيل، والتدفقات أصل وفايدة بس، ومعدل الفايدة الفعلي <b>8%</b>.</p>
+<ol>
+<li><b>التصنيف:</b> SPPI + احتفاظ للتحصيل = <b>تكلفة مستهلكة</b>.</li>
+<li><b>القياس الأولي:</b> 940,000 + 8,458 = <b>948,458</b>.</li>
+<li><b>إيراد الفايدة</b> = الرصيد الافتتاحي × 8%، مش الكوبون.</li>
+</ol>
+<div class="exhibit">
+  <p class="cap">جدول التكلفة المستهلكة</p>
+  <p class="ttl">إجمالي القيمة الدفترية قبل المخصص</p>
+  <table class="cmp sm">
+    <thead><tr><th>السنة</th><th class="num">رصيد أول</th><th class="num">فايدة 8%</th><th class="num">كوبون</th><th class="num">رصيد آخر</th></tr></thead>
+    <tbody>
+      <tr><td>2027</td><td class="num">948,458</td><td class="num">75,877</td><td class="num">(60,000)</td><td class="num">964,335</td></tr>
+      <tr><td>2028</td><td class="num">964,335</td><td class="num">77,147</td><td class="num">(60,000)</td><td class="num">981,482</td></tr>
+      <tr><td>2029</td><td class="num">981,482</td><td class="num">78,518</td><td class="num">(60,000)</td><td class="num">1,000,000</td></tr>
+      <tr class="total"><td>الإجمالي</td><td class="num"></td><td class="num">231,542</td><td class="num">(180,000)</td><td class="num"></td></tr>
+    </tbody>
+  </table>
+  <p class="note">فايدة 2029 رقم موازنة بسبب التقريب. إجمالي الفايدة = الكوبونات 180,000 + الخصم 51,542.</p>
+</div>
+<p><b>31 ديسمبر 2027:</b> مفيش زيادة جوهرية في مخاطر الائتمان. احتمال التعثّر خلال 12 شهر 2%، والخسارة لو حصل تعثّر (بالقيمة الحالية) 400,000. المخصص = 2% × 400,000 = <b>8,000</b>.</p>
+<p><b>31 ديسمبر 2028:</b> التصنيف الائتماني للمُصدر نزل بشكل واضح، وده زيادة جوهرية في مخاطر الائتمان، لكن السند لسه مش مضمحل ائتمانيًا. احتمال التعثّر على العمر الباقي 15%. المخصص = 15% × 400,000 = <b>60,000</b>، ومصروف السنة 60,000 − 8,000 = <b>52,000</b>.</p>
+<div class="box">
+<p style="margin:0 0 8px"><b>القيود:</b></p>
+<p class="jr" style="margin:0">1 Jan 2027 — Dr Financial asset 948,458 / Cr Cash 948,458<br>31 Dec 2027 — Dr Cash 60,000 / Dr Financial asset 15,877 / Cr Interest income 75,877<br>31 Dec 2027 — Dr Impairment loss 8,000 / Cr Loss allowance 8,000<br>31 Dec 2028 — Dr Cash 60,000 / Dr Financial asset 17,147 / Cr Interest income 77,147<br>31 Dec 2028 — Dr Impairment loss 52,000 / Cr Loss allowance 52,000</p>
+</div>
+<p><b>في القوائم المالية:</b> آخر 2027 السند بيظهر بالصافي 956,335 (964,335 − 8,000)، وآخر 2028 بـ 921,482 (981,482 − 60,000). وفايدة 2029 بتفضل محسوبة على الإجمالي 981,482 لأن السند في المرحلة 2 مش 3.</p>
+
+<h2>6 أخطاء بتضيّع درجات في أسئلة IFRS 9</h2>
+<ol>
+<li><b>حساب إيراد الفايدة بالكوبون</b> (60,000) بدل معدل الفايدة الفعلي على الرصيد الافتتاحي.</li>
+<li><b>تحميل تكاليف المعاملة مصروف</b> والأصل مش FVTPL، أو إضافتها على الأصل وهو FVTPL.</li>
+<li><b>تحويل رصيد OCI للأرباح والخسائر</b> عند بيع أسهم متصنّفة FVOCI. التحويل ده لأدوات الدين بس.</li>
+<li><b>اعتبار خسائر 12 شهر</b> هي العجز النقدي المتوقع في 12 شهر.</li>
+<li><b>حساب الفايدة على الصافي</b> في المرحلة 2. الصافي للأصل المضمحل ائتمانيًا بس.</li>
+<li><b>التصنيف بنيّة الإدارة لكل أصل لوحده</b>، من غير ما تذكر الاختبارين: نموذج الأعمال و SPPI.</li>
+</ol>
+<div class="box"><b>تكنيك الامتحان:</b> ابدأ إجابتك بجملة التصنيف وسببها (الاختبارين)، وبعدها ارسم جدول التكلفة المستهلكة. الرقم لوحده من غير سبب التصنيف بيسيب درجات الشرح.</div>
+
+<h2>أسئلة شائعة</h2>
+<p><b>إيه الفرق بين IFRS 9 و IAS 39 في الاضمحلال؟</b><br>IFRS 9 بيطبّق نموذج خسائر الائتمان المتوقعة: المخصص بيتكوّن من أول تاريخ تقرير، من غير ما تستنى حدث خسارة يحصل.</p>
+<p><b>هل ينفع أغيّر تصنيف الأسهم من FVOCI لـ FVTPL بعدين؟</b><br>لأ. الاختيار بيتاخد عند الاعتراف الأولي وغير قابل للرجوع فيه.</p>
+<p><b>مخصص العملاء بيتحسب إزاي؟</b><br>بالطريقة المبسّطة: خسائر العمر كله من أول يوم، وفي الغالب بمصفوفة مخصصات حسب شرائح التأخير.</p>
+
+<h2>عايز تتقن IFRS 9 قبل امتحان يونيو 2027؟</h2>
+<p>الأدوات المالية من أكتر الموضوعات اللي الدارسين بيلاقوها صعبة، وفريق الممتحنين في ACCA كاتب عنها <a href="https://www.accaglobal.com/gb/en/student/exam-support-resources/dipifr-study-resources/technical-articles/ifrs9-pt1.html" target="_blank" rel="noopener">مقال فني لدارسي DipIFR</a>. في دفعة <b>امتحان يونيو 2027</b> مع د. طارق التونسي — CA · FCCA · ESAA، بخبرة عملية 20+ سنة و10+ سنين تدريس، بنشرح المعيار بالتطبيق وبنحل عليه أسئلة بالأرقام والشرح. أكتر من 5,000 دارس خلال 10 سنين، ومتوسط نسبة النجاح في دفعاتنا بيوصل إلى 69%. المقال ده مابيغطّيش الاستبعاد من الدفاتر ومحاسبة التحوّط.</p>
+<a class="cta" href="https://wa.me/201050906103?text=%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%B9%D8%B1%D9%81%20%D8%AA%D9%81%D8%A7%D8%B5%D9%8A%D9%84%20%D8%AF%D8%A8%D9%84%D9%88%D9%85%D8%A9%20DipIFR%20%28%D9%85%D9%86%20%D9%85%D9%82%D8%A7%D9%84%20IFRS%209%20%D8%A7%D9%84%D8%A3%D8%AF%D9%88%D8%A7%D8%AA%20%D8%A7%D9%84%D9%85%D8%A7%D9%84%D9%8A%D8%A9%29" target="_blank" rel="noopener">اسأل على واتساب 01050906103</a>
+<p>اقرأ كمان: <a href="/blog/ifrs16-leases-explained/">IFRS 16: عقود الإيجار بمثال محلول</a> · <a href="/blog/ifrs15-five-step-model/">IFRS 15: الخطوات الخمس</a> · <a href="/blog/">كل المقالات</a></p>
+</article>
+
+<!-- ================= ENGLISH ================= -->
+<article id="en" lang="en" dir="ltr" hidden>
+<p class="crumb"><a href="https://tarek.one-academy.net/#en">Dr. Tarek Eltonsy — ACCA DipIFR</a> › <a href="/blog/#en">Articles</a></p>
+<h1>IFRS 9 Financial Instruments Explained: Classification, Measurement and Expected Credit Losses with a Worked Example</h1>
+<div class="by"><img src="../../ads/tarek_photo.jpg" alt="Dr. Tarek Eltonsy, DipIFR instructor"><div><b>Dr. Tarek Eltonsy — CA, FCCA, ESAA</b>27 December 2026 · <a href="https://tarek.one-academy.net/#en">tarek.one-academy.net</a></div></div>
+
+<p>Any company with trade receivables, a deposit, bonds, shares in another company or a bank loan has <b>financial instruments</b>. <b>IFRS 9 Financial Instruments</b> answers two questions: how is this financial asset or liability <b>measured</b> (amortised cost or fair value), and <b>when is a credit loss recognised</b> on it? The answer to the second changed completely: a loss is booked when it is <b>expected</b>, not once it has happened.</p>
+
+<div class="box"><b>The idea in one line:</b> a financial asset is classified using two tests, the <b>business model</b> and the <b>contractual cash flow characteristics</b>, and impairment follows the <b>expected credit loss</b> model. The standard applies to annual periods beginning on or after 1 January 2018 and replaced IAS 39 (<a href="https://www.ifrs.org/issued-standards/list-of-standards/ifrs-9-financial-instruments/" target="_blank" rel="noopener">the standard's page on the IFRS Foundation site</a>).</div>
+
+<h2>Classifying financial assets: two tests</h2>
+<p>Debt instruments, such as bonds, loans and receivables, are classified by asking two questions:</p>
+<ul>
+<li><b>The business model test:</b> why does the company hold these assets? To collect their contractual cash flows, to collect and sell, or to trade? This is assessed at portfolio level, not asset by asset.</li>
+<li><b>The SPPI test:</b> are the contractual cash flows <b>solely payments of principal and interest</b>?</li>
+</ul>
+<div class="exhibit">
+  <p class="cap">THE THREE MEASUREMENT CATEGORIES</p>
+  <p class="ttl">Debt instruments by the outcome of the two tests</p>
+  <table class="cmp sm">
+    <thead><tr><th>Category</th><th>Condition</th><th>Treatment</th></tr></thead>
+    <tbody>
+      <tr><td>Amortised cost</td><td>SPPI + hold to collect</td><td>Interest at the effective interest rate in profit or loss</td></tr>
+      <tr><td>FVOCI</td><td>SPPI + collect and sell</td><td>Interest, impairment and exchange differences in profit or loss; other fair value changes in OCI, reclassified to profit or loss on derecognition</td></tr>
+      <tr><td>FVTPL</td><td>Everything else</td><td>All fair value changes in profit or loss</td></tr>
+    </tbody>
+  </table>
+  <p class="note">There is also a fair value option: an asset may be designated at FVTPL on initial recognition if that eliminates or reduces an accounting mismatch.</p>
+</div>
+
+<h2>Equity investments: one choice, no way back</h2>
+<p>A share has no principal and interest, so it fails the SPPI test and the default is <b>FVTPL</b>. But if the share is <b>not held for trading</b>, the company may make an <b>irrevocable</b> election on initial recognition to present fair value changes in <b>OCI</b>. In that case:</p>
+<ul>
+<li>Dividends still go to profit or loss.</li>
+<li>The amount accumulated in OCI is <b>never reclassified to profit or loss</b>, even on sale. This is the opposite of FVOCI debt.</li>
+<li>There is no impairment test for shares: the expected loss model applies to debt instruments only.</li>
+</ul>
+
+<h2>Initial measurement, liabilities and reclassification</h2>
+<ul>
+<li><b>Initial measurement:</b> fair value, plus transaction costs (or minus, for a liability) if the item is not at FVTPL. For FVTPL items transaction costs stay out of the measurement.</li>
+<li><b>Financial liabilities:</b> most are at amortised cost. FVTPL covers liabilities held for trading, derivatives and those the company designates. For designated liabilities, the part of the fair value change caused by the company's <b>own credit risk</b> is presented in OCI.</li>
+<li><b>Reclassification:</b> financial assets are reclassified only when the <b>business model changes</b>, and prospectively. Liabilities are not reclassified.</li>
+</ul>
+
+<h2>Impairment: expected credit losses</h2>
+<p>The model applies to debt instruments at amortised cost and FVOCI, lease receivables, contract assets (IFRS 15), and certain loan commitments and financial guarantee contracts. An expected loss is a <b>probability-weighted</b> estimate, discounted at the effective interest rate and based on reasonable and supportable information.</p>
+<p>In practice the general model is known as the "three stages":</p>
+<div class="exhibit">
+  <p class="cap">THE GENERAL MODEL</p>
+  <p class="ttl">Allowance and interest at each stage</p>
+  <table class="cmp sm">
+    <thead><tr><th>Stage</th><th>Allowance</th><th>Interest revenue on</th></tr></thead>
+    <tbody>
+      <tr><td>1 — no significant increase in credit risk</td><td>12-month losses</td><td>Gross carrying amount</td></tr>
+      <tr><td>2 — significant increase in credit risk</td><td>Lifetime losses</td><td>Gross carrying amount</td></tr>
+      <tr><td>3 — credit-impaired</td><td>Lifetime losses</td><td>Net of the allowance</td></tr>
+    </tbody>
+  </table>
+  <p class="note">There is a rebuttable presumption that credit risk has increased significantly when payments are more than 30 days past due.</p>
+</div>
+<p><b>12-month losses</b> are not the cash shortfalls expected over the next 12 months. They are the part of lifetime losses that results from <b>default events possible within 12 months</b> after the reporting date.</p>
+<p><b>The simplified approach:</b> trade receivables and contract assets without a significant financing component carry a <b>lifetime</b> allowance from day one, with no tracking of stages. In practice this is done with a <b>provision matrix</b>: a loss rate for each ageing band, based on historical experience and adjusted for current and forecast conditions.</p>
+
+<h2>A worked example: a bond at amortised cost</h2>
+<p>On 1 January 2027 a company buys a bond with a nominal value of <b>EGP 1,000,000</b> for 940,000 and pays transaction costs of 8,458. The <b>6%</b> coupon is received at the end of each year and the bond is redeemed at nominal value after 3 years. The company intends to hold it to collect, the cash flows are principal and interest only, and the effective interest rate is <b>8%</b>.</p>
+<ol>
+<li><b>Classification:</b> SPPI + hold to collect = <b>amortised cost</b>.</li>
+<li><b>Initial measurement:</b> 940,000 + 8,458 = <b>948,458</b>.</li>
+<li><b>Interest income</b> = opening balance × 8%, not the coupon.</li>
+</ol>
+<div class="exhibit">
+  <p class="cap">AMORTISED COST SCHEDULE</p>
+  <p class="ttl">Gross carrying amount, before the allowance</p>
+  <table class="cmp sm">
+    <thead><tr><th>Year</th><th class="num">Opening</th><th class="num">Interest 8%</th><th class="num">Coupon</th><th class="num">Closing</th></tr></thead>
+    <tbody>
+      <tr><td>2027</td><td class="num">948,458</td><td class="num">75,877</td><td class="num">(60,000)</td><td class="num">964,335</td></tr>
+      <tr><td>2028</td><td class="num">964,335</td><td class="num">77,147</td><td class="num">(60,000)</td><td class="num">981,482</td></tr>
+      <tr><td>2029</td><td class="num">981,482</td><td class="num">78,518</td><td class="num">(60,000)</td><td class="num">1,000,000</td></tr>
+      <tr class="total"><td>Total</td><td class="num"></td><td class="num">231,542</td><td class="num">(180,000)</td><td class="num"></td></tr>
+    </tbody>
+  </table>
+  <p class="note">The 2029 interest is a balancing figure because of rounding. Total interest = coupons of 180,000 + the discount of 51,542.</p>
+</div>
+<p><b>31 December 2027:</b> no significant increase in credit risk. The probability of default within 12 months is 2%, and the loss if default occurs (at present value) is 400,000. Allowance = 2% × 400,000 = <b>8,000</b>.</p>
+<p><b>31 December 2028:</b> the issuer's credit rating has fallen sharply, which is a significant increase in credit risk, but the bond is not yet credit-impaired. The probability of default over the remaining life is 15%. Allowance = 15% × 400,000 = <b>60,000</b>, and the charge for the year is 60,000 − 8,000 = <b>52,000</b>.</p>
+<div class="box">
+<p style="margin:0 0 8px"><b>Entries:</b></p>
+<p class="jr" style="margin:0">1 Jan 2027 — Dr Financial asset 948,458 / Cr Cash 948,458<br>31 Dec 2027 — Dr Cash 60,000 / Dr Financial asset 15,877 / Cr Interest income 75,877<br>31 Dec 2027 — Dr Impairment loss 8,000 / Cr Loss allowance 8,000<br>31 Dec 2028 — Dr Cash 60,000 / Dr Financial asset 17,147 / Cr Interest income 77,147<br>31 Dec 2028 — Dr Impairment loss 52,000 / Cr Loss allowance 52,000</p>
+</div>
+<p><b>In the financial statements:</b> at the end of 2027 the bond is shown net at 956,335 (964,335 − 8,000), and at the end of 2028 at 921,482 (981,482 − 60,000). Interest for 2029 is still calculated on the gross 981,482, because the bond is in stage 2, not stage 3.</p>
+
+<h2>Six mistakes that cost marks in IFRS 9 questions</h2>
+<ol>
+<li><b>Using the coupon</b> (60,000) as interest income instead of the effective rate on the opening balance.</li>
+<li><b>Expensing transaction costs</b> when the asset is not at FVTPL, or adding them to an asset that is.</li>
+<li><b>Recycling the OCI balance</b> to profit or loss when FVOCI shares are sold. Recycling is for debt instruments only.</li>
+<li><b>Treating 12-month losses</b> as the cash shortfalls expected in 12 months.</li>
+<li><b>Calculating interest on the net amount</b> in stage 2. Net applies only to credit-impaired assets.</li>
+<li><b>Classifying by management's intention for a single asset</b>, without naming the two tests: business model and SPPI.</li>
+</ol>
+<div class="box"><b>Exam technique:</b> open your answer with the classification and the reason for it (the two tests), then draw the amortised cost schedule. A number without the reason leaves the explanation marks behind.</div>
+
+<h2>FAQ</h2>
+<p><b>How does IFRS 9 differ from IAS 39 on impairment?</b><br>IFRS 9 uses an expected credit loss model: an allowance is recognised from the first reporting date, without waiting for a loss event.</p>
+<p><b>Can I move shares from FVOCI to FVTPL later?</b><br>No. The election is made on initial recognition and is irrevocable.</p>
+<p><b>How is the allowance on trade receivables calculated?</b><br>Under the simplified approach: lifetime losses from day one, usually with a provision matrix by ageing band.</p>
+
+<h2>Want to master IFRS 9 before the June 2027 exam?</h2>
+<p>Financial instruments is one of the topics students find hardest, and ACCA's examining team has written a <a href="https://www.accaglobal.com/gb/en/student/exam-support-resources/dipifr-study-resources/technical-articles/ifrs9-pt1.html" target="_blank" rel="noopener">technical article on it for DipIFR students</a>. In the <b>June 2027 exam</b> intake with Dr. Tarek Eltonsy — CA · FCCA · ESAA, with 20+ years of practice and 10+ years teaching, we teach the standard through application and work questions that mix numbers with explanation. 5,000+ students in 10 years, and a cohort pass rate that reaches 69%. This article does not cover derecognition or hedge accounting.</p>
+<a class="cta" href="https://wa.me/201050906103?text=I%20want%20details%20of%20the%20DipIFR%20course%20%28from%20the%20IFRS%209%20financial%20instruments%20article%29" target="_blank" rel="noopener">WhatsApp +20 105 090 6103</a>
+<p>Read next: <a href="/blog/ifrs16-leases-explained/#en">IFRS 16: leases with a worked example</a> · <a href="/blog/ifrs15-five-step-model/#en">IFRS 15: the five-step model</a> · <a href="/blog/#en">All articles</a></p>
+</article>
+
+<footer>ONE Academy · www.one-academy.net · <a href="https://tarek.one-academy.net/">tarek.one-academy.net</a></footer>
+</div>
+<script>
+function setLang(l){document.documentElement.lang=l;document.documentElement.dir=l==='ar'?'rtl':'ltr';document.getElementById('ar').hidden=l!=='ar';document.getElementById('en').hidden=l!=='en';document.getElementById('btn-ar').setAttribute('aria-pressed',l==='ar');document.getElementById('btn-en').setAttribute('aria-pressed',l==='en');try{localStorage.setItem('tarek-lang',l)}catch(e){}}
+try{var l=location.hash==='#en'?'en':(localStorage.getItem('tarek-lang')||'ar');if(l==='en')setLang('en')}catch(e){}
+</script>
+</body>
+</html>
